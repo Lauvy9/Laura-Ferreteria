@@ -1,0 +1,39 @@
+header{
+  background-color: rgb(105, 101, 101);
+  width: 100%;
+}
+
+.header-container{
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .25rem;
+}
+
+.header-container img{
+  margin-left: 10px;
+  cursor: pointer;
+  padding-top: 15px;
+}
+.header-container a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.brand-link img {
+  width: 40px;   /* Ajustá el tamaño del iconito */
+  height: 40px;
+  object-fit: contain;
+  margin-right: 8px; /* Espacio con el texto */
+}
+
+/* Opcional: alinear bien todo */
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* separación logo - texto */
+  text-decoration: none;
+}
