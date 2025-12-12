@@ -1,7 +1,7 @@
 # React + Vite
 
 Proyecto de Comision 25232 de Talento Tech
-Alumna: Ybarra, Laura Veronica Dni: 42973533
+Alumna: Ybarra, Laura Veronica Dni: 4273533
 
 # Pre-Entrega
 
